@@ -1,6 +1,6 @@
 # Entretien des notes
 
-Commencer par le README et ouvrir uniquement la section pertinente. Rechercher un symbole ou une erreur précise avec git grep. Vérifier les versions et l’état réel avant de réutiliser une conclusion.
+À chaque nouvelle conversation Codex ou reprise, lire une fois le README. Réutiliser cet index pour la suite et ouvrir uniquement les sections pertinentes. Rechercher un symbole ou une erreur précise avec git grep. Vérifier les versions et l’état réel avant de réutiliser une conclusion.
 
 Après chaque tâche, conserver les informations durables qui économiseront du travail. Inclure les décisions et leurs raisons, les préférences techniques partageables, les commandes fiables, les erreurs et leurs corrections, les tests, les limites et la prochaine vérification. Corriger la fiche existante au lieu de dupliquer son historique. Ajouter une entrée à l’index pour chaque nouveau sujet.
 
