@@ -1,5 +1,7 @@
-# Reprendre le travail
+# Entretien des notes
 
-Lire le README et la note correspondant à la tâche. Vérifier la version et les fichiers actifs avant de réutiliser un réglage. Distinguer une valeur enregistrée, une valeur confirmée au lancement et un gain mesuré.
+Commencer par le README et ouvrir uniquement la section pertinente. Rechercher un symbole ou une erreur précise avec git grep. Vérifier les versions et l’état réel avant de réutiliser une conclusion.
 
-Quand une mise à jour est demandée, compléter la note concernée avec les résultats reproductibles, leurs limites et les questions restantes. Exclure les données personnelles, les secrets, les journaux bruts et les captures privées. Ne pas publier automatiquement le contenu des conversations.
+Après chaque tâche, conserver les informations durables qui économiseront du travail. Inclure les décisions et leurs raisons, les préférences techniques partageables, les commandes fiables, les erreurs et leurs corrections, les tests, les limites et la prochaine vérification. Corriger la fiche existante au lieu de dupliquer son historique. Ajouter une entrée à l’index pour chaque nouveau sujet.
+
+Ce dépôt est public. Exclure les données personnelles, les secrets, les journaux bruts, les captures privées, le code confidentiel et le contenu des conversations. Généraliser les chemins. Relire le diff, limiter le commit aux notes autorisées et vérifier le résultat distant. Ne jamais forcer un envoi divergent.

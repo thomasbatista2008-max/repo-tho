@@ -1,8 +1,8 @@
 # repo-tho
 
-Notes techniques pour reprendre les diagnostics d’une session à l’autre.
+Lire uniquement la fiche utile au travail en cours.
 
-- [Rendu, textures et fluidité dans Darner et LARP](notes/rendu.md)
-- [Consignes de reprise pour les agents](AGENTS.md)
-
-Le dépôt est public. Conserver les captures, les journaux bruts, les identifiants et les configurations personnelles hors du dépôt.
+- [Darner et LARP](notes/rendu.md) — qualité visuelle, réglages retenus, méthode de test.
+- [Cinq essais LARP](notes/essais.md) — résultats et limites de comparaison.
+- [Capture Windows](notes/capture.md) — télémétrie, synchronisation et récupération.
+- [Entretien des notes](AGENTS.md) — critères de mise à jour et confidentialité.
