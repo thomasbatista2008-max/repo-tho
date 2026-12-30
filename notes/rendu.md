@@ -28,3 +28,5 @@ Le profil Series X hérite des réglages avancés du jeu. Il sert de point de co
 5. Contrôler visuellement les marquages, la chaussée et les objets à distance. Un faible contraste ne prouve pas une texture manquante. Isoler d’abord le flou de mouvement, puis la génération puis le DLSS.
 
 Selon les [notes Darner v2026.12.30.01](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.30.01), laisser les shaders se préparer avant de comparer deux trajets. Sur RTX 40, privilégier la génération ×2 car le ×3 peut produire un mouvement irrégulier. Les nouveaux journaux détaillent les images longues et les blocages du chargement du monde.
+
+Dans Darner v2026.12.30.01, le générateur et le multiplicateur se choisissent séparément dans settings.ini. Pour MVFG ×6, utiliser `frame_generator = mvfg` et `frame_generation = 6x`. Le DLSS peut rester actif pour la mise à l’échelle. Frame Warp est incompatible avec MVFG. Vérifier le résultat en jeu.
