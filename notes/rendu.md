@@ -26,3 +26,5 @@ Le profil Series X hérite des réglages avancés du jeu. Il sert de point de co
 3. Refaire le même trajet avec le même véhicule, la même lumière et une vitesse comparable. Changer une seule variable par passage.
 4. Distinguer FPS moteur et générés. Comparer les temps d’image et les attentes GPU, CPU et textures sur les mêmes passages. Une capture à 30 Hz ne mesure pas tous les FPS affichés.
 5. Contrôler visuellement les marquages, la chaussée et les objets à distance. Un faible contraste ne prouve pas une texture manquante. Isoler d’abord le flou de mouvement, puis la génération puis le DLSS.
+
+Selon les [notes Darner v2026.12.30.01](https://git.gtahub.st/TrustNo1/Darner/releases/tag/v2026.12.30.01), laisser les shaders se préparer avant de comparer deux trajets. Sur RTX 40, privilégier la génération ×2 car le ×3 peut produire un mouvement irrégulier. Les nouveaux journaux détaillent les images longues et les blocages du chargement du monde.
