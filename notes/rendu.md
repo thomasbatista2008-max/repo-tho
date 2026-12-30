@@ -1,0 +1,28 @@
+# Rendu en conduite
+
+## Priorité
+
+Préserver les détails de la route, la stabilité de la végétation et des ombres. Accepter une baisse des FPS affichés quand elle améliore la qualité en mouvement. Surveiller les pauses longues séparément.
+
+## Darner
+
+Profil de départ orienté qualité, à valider en jeu. Le menu F10 écrit dans settings.ini et certaines préférences sont dans menu_style.ini. Les noms et les valeurs diffèrent de LARP. Lire les commentaires de la version installée avant de modifier un profil.
+
+- 1440p, DLSS Ultra Qualité, accentuation 0,3, génération DLSS ×2 avec Streamline, Reflex Boost. Désactiver le déverrouillage forcé du multi-frame generation.
+- Flou de mouvement désactivé. Détail complet, qualité des textures et du streaming sur High, 20 améliorations par image, distances bâtiments et modèles HD à 1,5, biais manuel neutre.
+- Limiter à deux les véhicules HD, conserver leurs textures Ultra. Rétroviseurs et volumétrie sur Medium. Ombres locales et directionnelles RT sur Low.
+- Vérifier les attentes de textures, la mémoire évincée par Windows et les temps de rendu dans les journaux natifs. Plusieurs options du moteur sont marquées expérimentales. Ce profil n’a pas encore de mesure après modification.
+
+## LARP 0.9.1
+
+Les quatre premiers trajets utilisaient DLSS Qualité et MVFG ×6. Le cinquième utilisait le rendu du jeu à 100 % en 1440p sans génération, avec le flou de mouvement réactivé. Ce dernier a donné davantage de FPS calculés mais davantage de zones peu contrastées. Les trajets et la lumière différaient. Impossible de conclure isolément sur le streaming ou la reconstruction.
+
+Le profil Series X hérite des réglages avancés du jeu. Il sert de point de comparaison avec la PS5 standard. Le profil PS5 Pro du lanceur vise un autre rendu. Aucun profil testé ne justifie une équivalence exacte avec la PS5.
+
+## Protocole de comparaison
+
+1. Sauvegarder la configuration hors du dépôt. Confirmer le lancement avec les valeurs attendues.
+2. Sur demande explicite, enregistrer uniquement la fenêtre du jeu pendant 120 secondes sans audio. Conserver les vidéos en local.
+3. Refaire le même trajet avec le même véhicule, la même lumière et une vitesse comparable. Changer une seule variable par passage.
+4. Distinguer FPS moteur et générés. Comparer les temps d’image et les attentes GPU, CPU et textures sur les mêmes passages. Une capture à 30 Hz ne mesure pas tous les FPS affichés.
+5. Contrôler visuellement les marquages, la chaussée et les objets à distance. Un faible contraste ne prouve pas une texture manquante. Isoler d’abord le flou de mouvement, puis la génération puis le DLSS.
